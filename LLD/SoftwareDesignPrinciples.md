@@ -1,0 +1,1 @@
+-One should know how to structure the code,make the code readable,maintainable,extensible and smell bad code.
